@@ -1,0 +1,4 @@
+experiment_name,control_users,control_conversions,treatment_users,treatment_conversions,mde_percent,crash_control,crash_treatment,support_control,support_treatment,churn_control,churn_treatment
+Checkout redesign,10000,500,10000,580,5,0.0012,0.0045,85,340,0.021,0.023
+Search filter change,12000,720,12000,745,5,0.0020,0.0021,60,62,0.018,0.0185
+Pricing banner,9000,630,9000,540,5,0.0015,0.0014,70,68,0.020,0.019
